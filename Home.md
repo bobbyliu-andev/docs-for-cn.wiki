@@ -61,6 +61,8 @@ CRMLS is certified. In details, we can pick data we will need
 1. 基本不支持海外注册域名备案，如未注册，建议在国内买域名，如[万网](https://wanwang.aliyun.com/)
 2. ICP备案人需为域名注册人本人，由本人当面委托商代（接入商）
 3. 如果购买服务器，务必选择**大陆**，香港也不行
+4. 需准备通讯地址，以备接收邮件
+5. 注册地座机，如北京公司需010座机
 
 ## Reference
 Reference存于Google Drive, 国内小伙伴请翻墙，或在上面link中自行获取。Google Drive只是集中存放了一些需要下载的文件
